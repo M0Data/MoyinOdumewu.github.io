@@ -6,6 +6,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
     <link rel="stylesheet" href="assets/css/main.css" />
     <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+    <style>
+        /* Left-align the opening banner and the About Me introduction */
+        #intro { text-align: left !important; align-items: flex-start !important; }
+        #intro h1, #intro p { text-align: left !important; margin-left: 0 !important; }
+        #intro .actions { justify-content: flex-start !important; }
+        #main .post.featured header.major,
+        #main .post.featured header.major * { text-align: left !important; }
+        #main .post.featured header.major ul.actions.special { justify-content: flex-start !important; }
+    </style>
+    <style>
+        #main .about { text-align: left; }
+        .about header.major { text-align: left; max-width: 46rem; margin: 0 auto; }
+        .about header.major h2, .about header.major p, .about h3 { text-align: left; }
+        .about header.major h2::before, .about header.major h2::after { display: none; }
+        .about p { line-height: 1.85; }
+        .about .lead { font-size: 1.35em; line-height: 1.6; color: #212931; }
+        .about .lead strong { background: linear-gradient(transparent 62%, #bdeefb 62%); }
+        .about .walk { list-style: none; margin: 2.5em 0; padding: 0; }
+        .about .walk > li { position: relative; padding: 0 0 2.25em 2.5em; }
+        .about .walk > li::before { content: ""; position: absolute; left: 0; top: .3em; width: 14px; height: 14px; border-radius: 50%; border: 3px solid #18bfef; background: #fff; }
+        .about .walk > li::after { content: ""; position: absolute; left: 6px; top: calc(.3em + 18px); bottom: 0; width: 2px; background: #d8edf4; }
+        .about .walk > li:last-child::after { display: none; }
+        .about .walk h3 { margin: 0 0 .5em; }
+        .about .walk p { margin: 0; }
+        .about .moves { display: flex; flex-wrap: wrap; gap: .6em; list-style: none; padding: 0; margin: 1em 0 0; }
+        .about .moves li { padding: .35em .9em; border: 2px solid #212931; font-size: .85em; }
+        .about .mission { background: #212931; color: #fff; padding: 1.75em; }
+        .about .mission p { color: #fff; font-size: 1.15em; }
+        .about ul.actions.special { justify-content: flex-start; }
+        @media screen and (max-width: 480px) {
+            .about .walk > li { padding-left: 1.75em; }
+            .about .mission { padding: 1.25em; }
+        }
+    </style>
 </head>
 
 <body class="is-preload">
@@ -30,6 +64,7 @@
     <nav id="nav">
         <ul class="links">
             <li class="active"><a href="index.html">Portfolio</a></li>
+            <li><a href="https://docs.google.com/document/d/1-7Hs8McPWoLysSbMwNropErgrTdg4Q9Ol_gc19S4WBw/preview" target="_blank" rel="noopener">My CV</a></li>
         </ul>
 
         <ul class="icons">
@@ -43,20 +78,35 @@
     <div id="main">
 
         <!-- About Me -->
-        <article class="post featured">
+        <article class="post featured about">
             <header class="major">
                 <h2><a href="https://github.com/M0Data">About Me</a></h2>
 
-                <p>Hi, I’m <strong>Moyinoluwa Odumewu</strong>, a <strong>Sales Analyst at ISN Medical</strong> and Data &amp; Business Analyst based in Lagos, Nigeria.</p>
+                <p class="lead">Hi, I’m Moyinoluwa Odumewu. I turn data into <strong>decisions a business can act on</strong>.</p>
+                <p>I’m a Sales Analyst at ISN Medical and a Data &amp; Business Analyst based in Lagos, Nigeria.</p>
 
-                <h3>What I Do</h3>
-                <p>I help companies and businesses make better decisions using <strong>actionable data insights</strong>, without losing sight of the business objective and measurable outcomes.</p>
-
-                <h3>How I Do It</h3>
-                <p>I combine <strong>analytical thinking, technical skills and business understanding</strong> to identify trends, uncover performance gaps, solve problems and translate complex data into practical recommendations.</p>
-
-                <h3>My Mission</h3>
-                <p>Ultimately, my mission is to <strong>bridge the gap between data and business decisions</strong>, helping organisations turn information into measurable business value.</p>
+                <ul class="walk">
+                    <li>
+                        <h3>What I do</h3>
+                        <p>I help companies and businesses make better decisions using <strong>actionable data insights</strong>, without losing sight of the business objective and measurable outcomes.</p>
+                    </li>
+                    <li>
+                        <h3>How I do it</h3>
+                        <p>I combine <strong>analytical thinking, technical skills and business understanding</strong> to turn complex data into practical recommendations.</p>
+                        <ul class="moves">
+                            <li>Identify trends</li>
+                            <li>Uncover performance gaps</li>
+                            <li>Solve problems</li>
+                            <li>Recommend what to do</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <h3>My mission</h3>
+                        <div class="mission">
+                            <p>To <strong style="color:#7fdcf7">bridge the gap between data and business decisions</strong>, helping organisations turn information into measurable business value.</p>
+                        </div>
+                    </li>
+                </ul>
 
                 <hr>
 
@@ -67,6 +117,15 @@
                     <li>Collect, clean and validate sales and field activity data using Microsoft Dynamics 365 and Senri CRM.</li>
                     <li>Use sales data analysis and market assessment to support sales performance and marketing decisions.</li>
                     <li>Collaborate with Sales, Finance, Sales Administration, Marketing and Operations to improve reporting and data quality.</li>
+                </ul>
+
+                <hr>
+
+                <h3 id="cv">My CV at a Glance</h3>
+                <p>Sales Analyst supporting sales operations through performance analysis, KPI tracking, reporting and CRM data management. Skilled in Excel, Power BI, SQL and Python, with previous analytics experience at Ebo, Corp, where automated reporting cut manual reporting time by 30%.</p>
+                <ul class="actions special">
+                    <li><a href="https://docs.google.com/document/d/1-7Hs8McPWoLysSbMwNropErgrTdg4Q9Ol_gc19S4WBw/preview" target="_blank" rel="noopener" class="button primary">View My CV</a></li>
+                    <li><a href="https://docs.google.com/document/d/1-7Hs8McPWoLysSbMwNropErgrTdg4Q9Ol_gc19S4WBw/export?format=pdf" class="button">Download PDF</a></li>
                 </ul>
 
                 <hr>
@@ -117,8 +176,8 @@
                 <header>
                     <h2><a href="https://github.com/M0Data/Customer-Demand-Intelligence-System">Customer Demand Intelligence System</a></h2>
                 </header>
-                <a href="https://github.com/M0Data/Customer-Demand-Intelligence-System" class="image fit"><img src="images/demand_intelligence.png" alt="Illustration of a demand forecasting dashboard"></a>
-                <p>Five-page Power BI solution covering reorder timing, product size preferences, seasonality and inventory risk across five branches.</p>
+                <a href="https://github.com/M0Data/Customer-Demand-Intelligence-System" class="image fit"><img src="images/demand-intelligence.png" alt="Illustration of a demand forecasting dashboard"></a>
+                <p>Analysed 2,000+ transactions across five branches in Power BI, found recurring stock shortages and identified a potential ₦35M+ revenue opportunity.</p>
                 <ul class="actions special">
                     <li><a href="https://github.com/M0Data/Customer-Demand-Intelligence-System" class="button">View Project</a></li>
                 </ul>
@@ -128,7 +187,7 @@
                 <header>
                     <h2><a href="https://github.com/M0Data/Customer-Financial-Analysis">Customer Financial Analysis</a></h2>
                 </header>
-                <a href="https://github.com/M0Data/Customer-Financial-Analysis" class="image fit"><img src="images/financial_analysis.png" alt="Illustration of a customer financial dashboard"></a>
+                <a href="https://github.com/M0Data/Customer-Financial-Analysis" class="image fit"><img src="images/customer-financial.png" alt="Illustration of a customer financial dashboard"></a>
                 <p>Excel and Power BI analysis of 2,000 customers, tracking financial indicators to inform card renewal and retention actions.</p>
                 <ul class="actions special">
                     <li><a href="https://github.com/M0Data/Customer-Financial-Analysis" class="button">View Project</a></li>
@@ -181,12 +240,12 @@
 
             <article>
                 <header>
-                    <h2><a href="https://github.com/M0Data/Call-center-Dashboard">Customer Support & Sales Operations Analysis</a></h2>
+                    <h2><a href="https://github.com/M0Data/Customer-Support-and-Sales-Operations-Analysis">Customer Support & Sales Operations Analysis</a></h2>
                 </header>
                 <a href="#" class="image fit"><img src="images/contact_center_management.jpg" alt="Call center analytics dashboard"></a>
                 <p>Dashboard tracking agent productivity, call volume, resolution rate, and satisfaction.</p>
                 <ul class="actions special">
-                    <li><a href="https://github.com/M0Data/Call-center-Dashboard" class="button">View Project</a></li>
+                    <li><a href="https://github.com/M0Data/Customer-Support-and-Sales-Operations-Analysis" class="button">View Project</a></li>
                 </ul>
             </article>
 
@@ -212,7 +271,7 @@
 
             <section>
                 <h3>Phone</h3>
-                <p><a href="tel:+2347072885119">(+234) 707-288-5119</a></p>
+                <p><a href="tel:+2347082575619">(+234) 708-257-5619</a></p>
             </section>
 
             <section>
@@ -249,7 +308,3 @@
 
 </body>
 </html>
-
-
-
-

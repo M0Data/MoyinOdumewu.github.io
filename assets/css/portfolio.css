@@ -7,3 +7,6 @@
 
 /* Brand badge image sizing */
 .tool-logos img{display:block;width:auto;height:22px;max-width:none;object-fit:contain;border-radius:2px}.skill-tools img{width:auto;height:20px;max-width:none;object-fit:contain}.role-tools{margin:14px 0}.role-tools span{border:0;background:transparent;padding:0}.role-tools img{height:24px}
+
+/* Local, CDN-independent technology marks: intentional compact monograms */
+.tech-mark{display:inline-flex;align-items:center;gap:7px;font:10px 'DM Mono',monospace;color:var(--ink);white-space:nowrap}.tech-mark>span{display:inline-grid;place-items:center;width:23px;height:23px;border:1px solid #aeb8a9;border-radius:5px;background:#f8f9f5;color:#17251f;font-size:8px;font-weight:700;letter-spacing:-.4px}.tool-logos .tech-mark{border:0;background:transparent;padding:0}.skill-tools .tech-mark{vertical-align:middle}

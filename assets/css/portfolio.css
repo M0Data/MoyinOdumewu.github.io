@@ -4,3 +4,6 @@
 
 /* Phase 2 refinement: ISN impact storytelling and skill marks */
 .impact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0 18px}.impact-item{padding:17px;background:#e9ebe4;border-top:2px solid #91ad55}.impact-kicker{display:block;font:9px 'DM Mono',monospace;letter-spacing:1px;color:var(--muted);margin-bottom:12px}.impact-item strong{display:block;font-size:15px;line-height:1.35}.impact-item p{font-size:11px;line-height:1.65;color:var(--muted);margin:9px 0 0}.skill-tools{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.skill-tools img{width:14px;height:14px;object-fit:contain;vertical-align:middle}@media(max-width:720px){.impact-grid{grid-template-columns:1fr}.impact-item{padding:15px}}
+
+/* Brand badge image sizing */
+.tool-logos img{width:auto;height:18px;max-width:22px;object-fit:contain;border-radius:2px}.skill-tools img{width:18px;height:18px;object-fit:contain}
